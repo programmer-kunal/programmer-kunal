@@ -140,7 +140,7 @@ Entertainment discovery app that helps users find movies and TV series by descri
 <div align="center">
 
 <a href="https://play.google.com/store/apps/details?id=com.kunal.sfinder">
-<img src="https://img.shields.io/badge/🎬_S_Finder:_Discover_What_To_Watch-78303C?style=for-the-badge&logo=google-play&logoColor=white"/>
+<img src="https://img.shields.io/badge/🎬 Download S Finder: Discover WhatToWatch-78303C?style=for-the-badge&logo=google-play&logoColor=white"/>
 </a>
 
 </div>
