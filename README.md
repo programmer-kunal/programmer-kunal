@@ -58,17 +58,6 @@
         <li><b>🧩 K Chat Extension:</b> Run all 4 AI tools on pasted text or screenshots from <i>any</i> external app.</li>
         <li><b>📞 Full Suite:</b> 1:1 & Group Chats, World Chat, Voice/Video Calling & media sharing.</li>
       </ul>
-      <p align="center">
-        <a href="https://play.google.com/store/apps/details?id=com.kunal.kchat">
-          <img src="https://img.shields.io/badge/Get_on_Play_Store-3159A6?style=for-the-badge&logo=google-play&logoColor=white" alt="Download K Chat"/>
-        </a>
-        <a href="https://github.com/programmer-kunal/KChat">
-          <img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="K Chat Repo"/>
-        </a>
-        <a href="https://k-chat-website.vercel.app/">
-          <img src="https://img.shields.io/badge/Site-4285F4?style=for-the-badge&logo=vercel&logoColor=white" alt="K Chat Website"/>
-        </a>
-      </p>
     </td>
     <td width="50%" valign="top">
       <div align="center">
@@ -83,18 +72,30 @@
         <li><b>⚡ Edge-First Architecture:</b> Ultra-fast backend built on <b>Cloudflare Workers & D1 SQLite</b>.</li>
         <li><b>🎨 Native Compose UI:</b> Smooth, cinema-inspired Jetpack Compose & MVVM experience.</li>
       </ul>
-      <br/>
-      <p align="center">
-        <a href="https://play.google.com/store/apps/details?id=com.kunal.sfinder">
-          <img src="https://img.shields.io/badge/Get_on_Play_Store-78303C?style=for-the-badge&logo=google-play&logoColor=white" alt="Download S Finder"/>
-        </a>
-        <a href="https://github.com/programmer-kunal/S-Finder">
-          <img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="S Finder Repo"/>
-        </a>
-        <a href="https://websfinder.vercel.app/">
-          <img src="https://img.shields.io/badge/Site-B24554?style=for-the-badge&logo=vercel&logoColor=white" alt="S Finder Website"/>
-        </a>
-      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://play.google.com/store/apps/details?id=com.kunal.kchat">
+        <img src="https://img.shields.io/badge/Get_on_Play_Store-3159A6?style=for-the-badge&logo=google-play&logoColor=white" alt="Download K Chat"/>
+      </a>
+      <a href="https://github.com/programmer-kunal/KChat">
+        <img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="K Chat Repo"/>
+      </a>
+      <a href="https://k-chat-website.vercel.app/">
+        <img src="https://img.shields.io/badge/Site-4285F4?style=for-the-badge&logo=vercel&logoColor=white" alt="K Chat Website"/>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://play.google.com/store/apps/details?id=com.kunal.sfinder">
+        <img src="https://img.shields.io/badge/Get_on_Play_Store-78303C?style=for-the-badge&logo=google-play&logoColor=white" alt="Download S Finder"/>
+      </a>
+      <a href="https://github.com/programmer-kunal/S-Finder">
+        <img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="S Finder Repo"/>
+      </a>
+      <a href="https://websfinder.vercel.app/">
+        <img src="https://img.shields.io/badge/Site-B24554?style=for-the-badge&logo=vercel&logoColor=white" alt="S Finder Website"/>
+      </a>
     </td>
   </tr>
 </table>
